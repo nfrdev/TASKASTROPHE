@@ -1,0 +1,7 @@
+# Roblox Studio transient lock file
+*.rbxl.lock
+
+# Local editor and operating-system noise
+.DS_Store
+Thumbs.db
+
